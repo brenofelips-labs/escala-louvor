@@ -55,6 +55,12 @@
     "vitest": "^5.1.1"
   },
   "pnpm": {
+    "overrides": {
+      "cross-spawn": "^7.1.1",
+      "effect": "^3.22.1",
+      "postcss": "^8.5.18",
+      "unzipper": "^0.12.4"
+    },
     "onlyBuiltDependencies": [
       "esbuild",
       "msgpackr-extract",
