@@ -46,12 +46,12 @@
     "@types/react-dom": "^19",
     "dotenv": "^18.0.10",
     "eslint": "^9",
-    "eslint-config-next": "15.5.29",
+    "eslint-config-next": "15.5.31",
     "prisma": "7.10.1",
     "tailwindcss": "^4",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "typescript": "^5",
-    "vite": "^8.4.1",
+    "vite": "^8.4.4",
     "vitest": "^5.1.2"
   },
   "pnpm": {
